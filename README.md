@@ -1,4 +1,4 @@
-# 💬 Chatbot template
+# 💬 AI Based Document Search and Knowledge Retrieval with Conversational Interface
 
 A simple Streamlit app that shows how to build a chatbot using OpenAI's GPT-3.5.
 
